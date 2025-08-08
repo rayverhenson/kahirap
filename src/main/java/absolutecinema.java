@@ -74,16 +74,16 @@ public class absolutecinema extends javax.swing.JFrame {
         int g3 = Integer.parseInt(txt3rd.getText());
         int g4 = Integer.parseInt(txt4th.getText()); 
         
-        int average = g1 + g2 + g3 + g4;
-        int total = average / 4;
+        float average = g1 + g2 + g3 + g4;
+        float total = average / 4;
         
-        if(average >= 75)
+        if(average <= 84.5)
         {
-        JOptionPane.showMessageDialog(null, "Your Passed", "AVERAGE", JOptionPane.INFORMATION_MESSAGE);
+        JOptionPane.showMessageDialog(null, "Your Passed:"+total , "AVERAGE", JOptionPane.INFORMATION_MESSAGE);
         }
-        else if (average >= 85)
+        else if (average >= 99.9)
         {
-        JOptionPane.showMessageDialog(null, "Your Passed, With honors!", "AVERAGE", JOptionPane.INFORMATION_MESSAGE);
+        JOptionPane.showMessageDialog(null, "Your Passed, With honors!:"+total, "AVERAGE", JOptionPane.INFORMATION_MESSAGE);
         }
         
         else
